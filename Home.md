@@ -2,7 +2,7 @@
 
 **AI-powered, privacy-first meal analytics for research and clinical innovation**
 
-> *Built during my first summer internship (July 2026) in collaboration with NYU Langone Health, Precision Medicine.*
+> *Built as my first summer research project (2026) in collaboration with NYU Langone Health, Precision Medicine.*
 
 ---
 
