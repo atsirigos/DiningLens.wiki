@@ -22,7 +22,7 @@ DiningLens addresses the **data collection layer** — turning meal photos into 
 
 ## Internship context
 
-This project was developed during my **first summer internship** at **NYU Langone Health (Precision Medicine, July 2026)**. I worked on building a practical tool that researchers could deploy in lab settings with minimal cloud dependency.
+This project was developed as my first summer research project (2026) in collaboration with the Division of Precision Medicine at NYU Langone Health. I worked on building a practical tool that researchers could deploy in lab settings with minimal cloud dependency.
 
 ## Design principles
 
