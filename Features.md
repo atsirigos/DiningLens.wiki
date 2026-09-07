@@ -49,7 +49,7 @@ DiningLens has **nine integrated modules** in the main app, plus standalone util
 ## 🗑️ Trash
 
 - Soft delete with restore
-- Permanent purge when ready
+- Permanent deletion when ready
 
 ## ⚡ Processing
 
